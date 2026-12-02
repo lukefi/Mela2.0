@@ -5,6 +5,10 @@ from collections.abc import Callable
 from pathlib import Path
 import sqlite3
 from typing import Generator, Optional
+
+from bscore.collected_data import CollectedData
+from bscore.exceptions import MetsiException
+
 from lukefi.metsi.data.formats.forest_centre.forest_centre_builder import GeoPackageBuilder, XMLBuilder
 from lukefi.metsi.data.formats.nfi.vmi10_builder import VMI10Builder
 from lukefi.metsi.data.formats.nfi.vmi11_builder import VMI11Builder
@@ -23,11 +27,9 @@ from lukefi.metsi.data.formats.nfi.vmi9_builder import VMI9Builder
 from lukefi.metsi.domain.forestry_types import SimResults
 from lukefi.metsi.domain.forestry_types import StandList, ForestStand
 from lukefi.metsi.data.formats.declarative_conversion import Conversion
-from lukefi.metsi.core.collected_data import CollectedData
 from lukefi.metsi.data.util.csv_utils import STAND_INTERNAL_COLUMNS, csv_cell
 from lukefi.metsi.data.vector_model import DTYPES_TREE, DTYPES_STRATA
 from lukefi.metsi.data.model import stand_as_internal_row
-from lukefi.metsi.core.exceptions import MetsiException
 
 StandReader = Callable[[str | Path], StandList]
 StandWriter = Callable[[Path, ExportableContainer[ForestStand]], None]

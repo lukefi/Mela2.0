@@ -1,5 +1,9 @@
 from copy import deepcopy
 
+from bscore.collected_data import OpTuple
+from bscore.treatment import Treatment
+from bscore.exceptions import MetsiException
+
 from lukefi.metsi.data.enums.motti import MottiSpecies
 from lukefi.metsi.data.model import ForestStand, MottiState
 from lukefi.metsi.domain.collected_data import RemovedTrees, CollectedData
@@ -11,9 +15,6 @@ from lukefi.metsi.domain.natural_processes.motti_util import (
 from lukefi.metsi.domain.forestry_treatments.treatment_util import collect_removed_trees
 from lukefi.metsi.forestry.aggregates_internal import calc_tree_basal_areas
 from lukefi.metsi.forestry.naturalprocess.motti_dll_wrapper import Motti4DLL
-from lukefi.metsi.core.collected_data import OpTuple
-from lukefi.metsi.core.treatment import Treatment
-from lukefi.metsi.core.exceptions import MetsiException
 from lukefi.metsi.forestry.storey import manage_existing_storeys
 
 
@@ -22,7 +23,7 @@ def pct_fn(stand: ForestStand,
            remaining_n: list[float] | dict[MottiSpecies, float] | None = None) -> OpTuple[ForestStand]:
     """
     Motti-only sapling treatment.
-    
+
     Relative to pre-commercial thinnig. Also adds naturally regenerated saplings on the stand.
 
     Optional parameters:

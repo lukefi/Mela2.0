@@ -4,7 +4,10 @@ from typing import Optional
 import numpy as np
 import numpy.typing as npt
 import pandas as pd
-from lukefi.metsi.core.preop import PreprocessingOperation
+
+from bscore.preop import PreprocessingOperation
+from bscore.exceptions import MetsiException
+
 from lukefi.metsi.data.conversion import vmi2internal
 from lukefi.metsi.data.enums.internal import (
     EPSG_2393_ALIASES,
@@ -28,7 +31,6 @@ from lukefi.metsi.forestry.preprocessing.ages import ages
 from lukefi.metsi.forestry.preprocessing.coordinate_conversion import convert_location_to_ykj
 from lukefi.metsi.forestry.preprocessing.tree_generation import (
     adjust_ages, adjust_retention_trees, reference_trees_from_tree_stratum)
-from lukefi.metsi.core.exceptions import MetsiException
 from lukefi.metsi.forestry.storey import (
     promote_either_storey_to_dominant,
     stand_has_only_retention_storey,

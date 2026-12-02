@@ -1,10 +1,11 @@
+from bscore.generators import Alternatives, Event, Sequence
+from bscore.instructions import SimulationInstruction
+from bscore.sim_control import Preprocessing, Simulation
+from bscore.transition import Transition
+from bscore.treatment import do_nothing
+
 from lukefi.metsi.app.metsi_control import AppConfiguration, MetsiControl
 from lukefi.metsi.app.metsi_enum import RunMode, StateFormat, StrataOrigin
-from lukefi.metsi.core.generators import Alternatives, Event, Sequence
-from lukefi.metsi.core.instructions import SimulationInstruction
-from lukefi.metsi.core.sim_control import Preprocessing, Simulation
-from lukefi.metsi.core.transition import Transition
-from lukefi.metsi.core.treatment import do_nothing
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.domain.collected_data import NaturalProcessInfo
 from lukefi.metsi.domain.conditions import RelativeTimePoints

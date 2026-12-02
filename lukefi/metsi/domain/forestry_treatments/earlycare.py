@@ -1,6 +1,9 @@
 from copy import deepcopy
 
-from lukefi.metsi.core.exceptions import MetsiException
+from bscore.exceptions import MetsiException
+from bscore.collected_data import CollectedData, OpTuple
+from bscore.treatment import Treatment
+
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.domain.collected_data import RemovedTrees
 from lukefi.metsi.domain.forestry_treatments.treatment_util import collect_removed_trees
@@ -11,8 +14,6 @@ from lukefi.metsi.domain.natural_processes.motti_util import (
 )
 from lukefi.metsi.forestry.aggregates_internal import calc_tree_basal_areas
 from lukefi.metsi.forestry.naturalprocess.motti_dll_wrapper import Motti4DLL
-from lukefi.metsi.core.collected_data import CollectedData, OpTuple
-from lukefi.metsi.core.treatment import Treatment
 from lukefi.metsi.forestry.storey import update_storeys
 
 

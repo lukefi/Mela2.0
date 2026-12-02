@@ -1,14 +1,15 @@
 import sqlite3
 import unittest
 
+from bscore.condition import Condition
+from bscore.generators import Alternatives, Event
+from bscore.instructions import SimulationInstruction
+from bscore.sim_control import Simulation
+from bscore.simulation_payload import SimulationPayload
+from bscore.simulator import _simulate_unit
+
 from lukefi.metsi.app.metsi_control import AppConfiguration, MetsiControl
 from lukefi.metsi.app.metsi_enum import RunMode, StateFormat
-from lukefi.metsi.core.condition import Condition
-from lukefi.metsi.core.generators import Alternatives, Event
-from lukefi.metsi.core.instructions import SimulationInstruction
-from lukefi.metsi.core.sim_control import Simulation
-from lukefi.metsi.core.simulation_payload import SimulationPayload
-from lukefi.metsi.core.simulator import _simulate_unit
 from tests.toy_model import ToyModel, ToyTransition, toy_inc
 
 

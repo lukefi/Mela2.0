@@ -1,7 +1,9 @@
 from typing import Optional
 import numpy as np
-from lukefi.metsi.core.exceptions import MetsiException
-from lukefi.metsi.core.initialization import Initialization
+
+from bscore.exceptions import MetsiException
+from bscore.initialization import Initialization
+
 from lukefi.metsi.data.conversion import internal2motti
 from lukefi.metsi.data.enums.internal import CRS, CuttingMethod, Storey, TreeSpecies
 from lukefi.metsi.data.enums.motti import MottiStorey

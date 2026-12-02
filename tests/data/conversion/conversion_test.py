@@ -1,3 +1,5 @@
+from bscore.exceptions import MetsiException
+
 from lukefi.metsi.data.conversion import vmi2internal
 from lukefi.metsi.data.enums.internal import CuttingMethod
 from lukefi.metsi.data.enums.vmi import VmiIteration
@@ -5,7 +7,6 @@ from lukefi.metsi.data.formats.nfi import vmi_util
 from lukefi.metsi.data.formats.nfi.vmi12_builder import VMI12Builder
 from lukefi.metsi.data.formats.nfi.vmi13_builder import VMI13Builder
 from lukefi.metsi.data.formats.nfi.vmi_const import *
-from lukefi.metsi.core.exceptions import MetsiException
 from tests.data import test_util
 
 

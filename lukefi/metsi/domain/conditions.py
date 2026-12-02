@@ -1,8 +1,9 @@
 from typing import Optional
-from lukefi.metsi.core.condition import Condition
-from lukefi.metsi.core.model import ComputationalUnit
-from lukefi.metsi.core.simulation_payload import OperationHistory, SimulationPayload
-from lukefi.metsi.core.treatment import Treatment
+
+from bscore.condition import Condition
+from bscore.model import ComputationalUnit
+from bscore.simulation_payload import OperationHistory, SimulationPayload
+from bscore.treatment import Treatment
 
 
 class TimePoints[T: ComputationalUnit](Condition[T]):

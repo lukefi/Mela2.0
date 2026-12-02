@@ -1,6 +1,15 @@
 import unittest
 import numpy as np
 import pandas as pd
+
+from bscore.utils.select_units import (
+    Mode,
+    ProfileXMode,
+    SelectionSet,
+    SelectionTarget,
+    TargetType,
+    select_units)
+
 from lukefi.metsi.data.enums.internal import (
     CrownClass,
     CuttingMethod,
@@ -16,13 +25,6 @@ from lukefi.metsi.data.enums.internal import (
     TreeManagementCategory,
     TreeType)
 from lukefi.metsi.data.model import ForestStand
-from lukefi.metsi.core.utils.select_units import (
-    Mode,
-    ProfileXMode,
-    SelectionSet,
-    SelectionTarget,
-    TargetType,
-    select_units)
 from lukefi.metsi.data.vector_model import ReferenceTrees
 
 

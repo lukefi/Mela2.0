@@ -1,5 +1,6 @@
-from lukefi.metsi.core.collected_data import OpTuple
-from lukefi.metsi.core.treatment import Treatment
+from bscore.collected_data import OpTuple
+from bscore.treatment import Treatment
+
 from lukefi.metsi.data.enums.internal import DrainageCategory, SoilPeatlandCategory
 from lukefi.metsi.data.model import ForestStand
 

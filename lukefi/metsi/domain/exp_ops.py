@@ -1,10 +1,12 @@
 """ Operations related for manipulating the exporting related formats.
 NOTE: Only for pipeline component 'export_prepro' """
 import numpy as np
+
+from bscore.exceptions import ConfigurationException
+
 from lukefi.metsi.data.enums.internal import TreeCategory
 from lukefi.metsi.domain.forestry_types import StandList
 from lukefi.metsi.data.conversion.internal2mela import mela_stand
-from lukefi.metsi.core.exceptions import ConfigurationException
 
 
 def _recreate_stand_indices(stands: StandList) -> StandList:

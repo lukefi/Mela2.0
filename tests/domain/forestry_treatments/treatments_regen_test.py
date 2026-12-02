@@ -3,7 +3,6 @@ import unittest
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.data.enums.internal import Origin, TreeSpecies
 from lukefi.metsi.domain.forestry_treatments.regeneration import RegenerationDecl, regeneration_fn
-from lukefi.metsi.core.exceptions import MetsiException
 
 
 class RegenerationTest(unittest.TestCase):

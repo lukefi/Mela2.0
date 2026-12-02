@@ -5,6 +5,8 @@ from typing import Mapping
 import numpy as np
 import numpy.typing as npt
 
+from bscore.exceptions import MetsiException
+
 from lukefi.metsi.data.vector_model import ReferenceTrees
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.data.enums.mela import (
@@ -28,7 +30,6 @@ from lukefi.metsi.data.enums.internal import (
 
 )
 from lukefi.metsi.data.conversion.util import apply_mappers
-from lukefi.metsi.core.exceptions import MetsiException
 
 
 _SPECIES_MAP = {

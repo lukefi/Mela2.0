@@ -2,7 +2,9 @@ import unittest
 from dataclasses import dataclass
 from pathlib import Path
 from typing import cast
-from lukefi.metsi.core.utils.lookup_table import LookupTable
+
+from bscore.utils.lookup_table import LookupTable
+
 from lukefi.metsi.domain.domain_tables import min_stems_table
 from lukefi.metsi.data.enums.internal import SiteType
 from lukefi.metsi.data.model import ForestStand

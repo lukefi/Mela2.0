@@ -3,12 +3,13 @@ from unittest.mock import patch
 
 import numpy as np
 
+from bscore.utils.select_units import SelectionSet, SelectionTarget
+from bscore.exceptions import MetsiException
+
 from lukefi.metsi.data.enums.internal import Storey, TreeManagementCategory, TreeType
 from lukefi.metsi.data.model import ForestStand
-from lukefi.metsi.core.utils.select_units import SelectionSet, SelectionTarget
 from lukefi.metsi.data.vector_model import ReferenceTrees
 from lukefi.metsi.domain.forestry_treatments.mark_trees import mark_trees_fn
-from lukefi.metsi.core.exceptions import MetsiException
 
 
 class MarkTreesTest(unittest.TestCase):

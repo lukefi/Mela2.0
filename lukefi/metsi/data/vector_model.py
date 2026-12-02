@@ -3,6 +3,8 @@ from typing import Any, Optional
 import numpy as np
 import numpy.typing as npt
 
+from bscore.model import DTypeDeclaration, VectorData
+
 from lukefi.metsi.data.enums.internal import (
     CrownClass,
     DamageType,
@@ -14,7 +16,6 @@ from lukefi.metsi.data.enums.internal import (
     TreeSpecies,
     TreeType)
 from lukefi.metsi.data.formats.util import convert_str_to_type as conv
-from lukefi.metsi.core.model import DTypeDeclaration, VectorData
 
 DTYPES_TREE: dict[str, DTypeDeclaration] = {
     "identifier": (np.dtype("U30"), ""),

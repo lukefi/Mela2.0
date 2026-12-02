@@ -1,4 +1,5 @@
-from lukefi.metsi.core.exceptions import MetsiException
+from bscore.exceptions import MetsiException
+
 from lukefi.metsi.data.enums.internal import (
     FertilizationType, MetsiEnum, CONIFEROUS_SPECIES, DECIDUOUS_SPECIES,
     DrainageCategory, DrainedPeatlandForestType, Storey, TreeSpecies, SiteType,

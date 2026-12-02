@@ -1,11 +1,12 @@
 from sqlite3 import Connection
 import sqlite3
 from typing import override
-from lukefi.metsi.core.collected_data import CollectedData, OpTuple
-from lukefi.metsi.core.exceptions import MetsiException
-from lukefi.metsi.core.model import ComputationalUnit
-from lukefi.metsi.core.transition import Transition
-from lukefi.metsi.core.treatment import Treatment
+
+from bscore.collected_data import CollectedData, OpTuple
+from bscore.exceptions import MetsiException
+from bscore.model import ComputationalUnit
+from bscore.transition import Transition
+from bscore.treatment import Treatment
 
 
 class ToyModel(ComputationalUnit):
@@ -83,6 +84,7 @@ class ToyModel(ComputationalUnit):
         _ = db
         _ = sqlite_decl
         raise MetsiException("create_database_tables not implemented for ToyModel")
+
 
 class ToyTransition(Transition[ToyModel]):
     def __init__(self, max_step: int = 1, **parameters):

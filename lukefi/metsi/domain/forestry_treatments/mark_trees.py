@@ -1,15 +1,17 @@
 
 from typing import Any
 import numpy as np
-from lukefi.metsi.data.model import ForestStand
-from lukefi.metsi.core.utils.select_units import (
+
+from bscore.utils.select_units import (
     SelectionSet,
     SelectionTarget,
     select_units,
     Mode)
-from lukefi.metsi.core.collected_data import OpTuple
-from lukefi.metsi.core.exceptions import MetsiException
-from lukefi.metsi.core.treatment import Treatment
+from bscore.collected_data import OpTuple
+from bscore.exceptions import MetsiException
+from bscore.treatment import Treatment
+
+from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.domain.natural_processes.motti_util import split_and_update_motti_yp_tree, update_motti_aggregates
 from lukefi.metsi.forestry.aggregates_internal import calc_tree_basal_areas
 from lukefi.metsi.forestry.storey import manage_existing_storeys

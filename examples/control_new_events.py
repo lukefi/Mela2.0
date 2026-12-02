@@ -1,3 +1,7 @@
+from bscore.sim_control import Preprocessing, Simulation
+from bscore.transition import Transition
+from bscore.instructions import SimulationInstruction
+
 from lukefi.metsi.app.metsi_enum import RunMode, StateFormat
 from lukefi.metsi.app.metsi_control import AppConfiguration, MetsiControl
 from lukefi.metsi.data.model import ForestStand
@@ -7,9 +11,6 @@ from lukefi.metsi.domain.natural_processes.grow_motti import grow_motti_fn
 from lukefi.metsi.domain.natural_processes.motti_initialization import motti_init
 from lukefi.metsi.domain.pre_ops import generate_reference_trees, supplement_storey_information
 from lukefi.metsi.forestry.naturalprocess.motti_dll_wrapper import Motti4DLL
-from lukefi.metsi.core.sim_control import Preprocessing, Simulation
-from lukefi.metsi.core.transition import Transition
-from lukefi.metsi.core.instructions import SimulationInstruction
 
 from examples.declarations.sqlite import sqlite_decl
 from user_events import Mounding
@@ -27,8 +28,8 @@ control_structure = MetsiControl[ForestStand](
     preprocessing=Preprocessing[ForestStand](
         operations=[
             generate_reference_trees(
-                n_trees= 10,
-                method= "weibull",
+                n_trees=10,
+                method="weibull",
             ),
             supplement_storey_information()
         ],

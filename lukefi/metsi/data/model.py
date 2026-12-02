@@ -8,6 +8,11 @@ from typing import Any, Optional, override
 from dataclasses import dataclass
 
 import numpy as np
+
+from bscore.exceptions import MetsiException
+from bscore.model import ComputationalUnit, Finalizable
+from bscore.treatment import PredeterminedTreatment
+
 from lukefi.metsi.data.enums.internal import (
     CRS,
     CuttingMethod,
@@ -34,9 +39,6 @@ from lukefi.metsi.forestry.aggregates_internal import (
     calc_tree_basal_areas,
     determine_dominant_species)
 from lukefi.metsi.forestry.volume import calc_tree_volumes
-from lukefi.metsi.core.exceptions import MetsiException
-from lukefi.metsi.core.model import ComputationalUnit, Finalizable
-from lukefi.metsi.core.treatment import PredeterminedTreatment
 from lukefi.metsi.forestry.naturalprocess.motti_dll_wrapper import Motti4DLL
 
 STANDS_TYPES = {
