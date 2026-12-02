@@ -3,7 +3,8 @@ from typing import cast
 import numpy as np
 import unittest
 
-from lukefi.metsi.core.utils.select_units import Mode, ProfileXMode, SelectionSet, SelectionTarget, TargetType
+from bscore.utils.select_units import Mode, ProfileXMode, SelectionSet, SelectionTarget, TargetType
+
 from lukefi.metsi.data.enums.internal import OwnerCategory, Storey
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.data.vector_model import ReferenceTrees

@@ -3,12 +3,19 @@ import sys
 import sqlite3
 from typing import Optional, Sequence, cast
 
+
+from bscore.preprocessor import preprocess_units
+from bscore.sim_control import Resimulation
+from bscore.collected_data import CollectableDataTypes
+from bscore.db_utils import create_database_tables
+from bscore.exceptions import MetsiException
+from bscore.resimulation import resimulate_schedules
+from bscore.simulation_payload import SimulationPayload
+from bscore.simulator import simulate_alternatives
+from bscore.updating import update_units
+
 from lukefi.metsi.app.metsi_enum import RunMode
-from lukefi.metsi.core.preprocessor import (
-    preprocess_units
-)
 from lukefi.metsi.app.app_io import parse_cli_arguments
-from lukefi.metsi.core.sim_control import Resimulation
 from lukefi.metsi.domain.forestry_types import StandList
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.app.export import export_preprocessed
@@ -18,15 +25,8 @@ from lukefi.metsi.app.file_io import (
     read_stands_from_file,
     delete_existing_export_files,
     read_control_module)
-from lukefi.metsi.core.collected_data import CollectableDataTypes
-from lukefi.metsi.core.db_utils import create_database_tables
-from lukefi.metsi.core.exceptions import MetsiException
-from lukefi.metsi.core.resimulation import resimulate_schedules
-from lukefi.metsi.core.simulation_payload import SimulationPayload
-from lukefi.metsi.core.simulator import simulate_alternatives
 from lukefi.metsi.app.console_logging import print_logline
 from lukefi.metsi.app.metsi_control import MetsiControl
-from lukefi.metsi.core.updating import update_units
 
 
 def _preprocess(control: MetsiControl[ForestStand], stands: StandList) -> StandList:

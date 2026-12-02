@@ -4,8 +4,9 @@ from typing import Callable, TYPE_CHECKING
 import numpy as np
 import numpy.typing as npt
 
-from lukefi.metsi.core.collected_data import CollectedData
-from lukefi.metsi.core.transition import TransitionFn
+from bscore.collected_data import CollectedData
+from bscore.transition import TransitionFn
+
 from lukefi.metsi.data.enums.internal import (
     Storey,
     TreeManagementCategory,

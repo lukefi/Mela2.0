@@ -1,3 +1,10 @@
+from bscore.condition import Condition
+from bscore.generators import Alternatives, Event, Sequence
+from bscore.transition import Transition
+from bscore.instructions import SimulationInstruction
+from bscore.treatment import do_nothing
+from bscore.sim_control import Preprocessing, Simulation
+
 from lukefi.metsi.app.metsi_enum import RunMode, StateFormat
 from lukefi.metsi.app.metsi_control import AppConfiguration, MetsiControl
 from lukefi.metsi.data.model import ForestStand
@@ -11,12 +18,6 @@ from lukefi.metsi.domain.pre_ops import (
 from lukefi.metsi.domain.natural_processes.grow_motti import grow_motti_fn
 from lukefi.metsi.domain.natural_processes.motti_initialization import motti_init
 from lukefi.metsi.forestry.naturalprocess.motti_dll_wrapper import Motti4DLL
-from lukefi.metsi.core.condition import Condition
-from lukefi.metsi.core.generators import Alternatives, Event, Sequence
-from lukefi.metsi.core.transition import Transition
-from lukefi.metsi.core.instructions import SimulationInstruction
-from lukefi.metsi.core.treatment import do_nothing
-from lukefi.metsi.core.sim_control import Preprocessing, Simulation
 
 Motti4DLL.load()
 

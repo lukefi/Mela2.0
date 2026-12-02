@@ -1,3 +1,7 @@
+from bscore.treatment import Treatment
+from bscore.collected_data import OpTuple
+from bscore.exceptions import MetsiException
+
 from lukefi.metsi.data.conversion.internal2motti import convert_fertilization_type
 from lukefi.metsi.data.enums.internal import FertilizationType
 from lukefi.metsi.data.model import ForestStand
@@ -7,9 +11,6 @@ from lukefi.metsi.domain.natural_processes.motti_util import (
     prune_reference_trees_not_in_motti,
 )
 from lukefi.metsi.forestry.naturalprocess.motti_dll_wrapper import Motti4DLL
-from lukefi.metsi.core.treatment import Treatment
-from lukefi.metsi.core.collected_data import OpTuple
-from lukefi.metsi.core.exceptions import MetsiException
 
 
 def peatland_fertilization_fn(stand: ForestStand,

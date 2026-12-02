@@ -1,10 +1,11 @@
 from typing import Any
 import numpy as np
 
-from lukefi.metsi.core.treatment import Treatment
-from lukefi.metsi.core.utils.select_units import Mode, SelectionSet, SelectionTarget, select_units
+from bscore.treatment import Treatment
+from bscore.utils.select_units import Mode, SelectionSet, SelectionTarget, select_units
+from bscore.collected_data import CollectedData, OpTuple
+
 from lukefi.metsi.data.model import ForestStand
-from lukefi.metsi.core.collected_data import CollectedData, OpTuple
 from lukefi.metsi.data.vector_model import ReferenceTrees
 from lukefi.metsi.domain.collected_data import RemovedTrees
 from lukefi.metsi.domain.natural_processes.motti_util import update_motti_state_after_cutting

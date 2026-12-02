@@ -1,8 +1,9 @@
 from typing import Sequence
 
+from bscore.condition import Condition, PostCondition
+from bscore.simulation_payload import SimulationPayload
+
 from lukefi.metsi.data.model import ForestStand
-from lukefi.metsi.core.condition import Condition, PostCondition
-from lukefi.metsi.core.simulation_payload import SimulationPayload
 
 StandList = Sequence[ForestStand]
 ForestOpPayload = SimulationPayload[ForestStand]

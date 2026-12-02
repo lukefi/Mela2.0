@@ -4,8 +4,9 @@ from typing import override
 import numpy as np
 import numpy.typing as npt
 
+from bscore.collected_data import CollectedData
+
 from lukefi.metsi.data.vector_model import ReferenceTrees
-from lukefi.metsi.core.collected_data import CollectedData
 
 
 class RemovedTrees(CollectedData):

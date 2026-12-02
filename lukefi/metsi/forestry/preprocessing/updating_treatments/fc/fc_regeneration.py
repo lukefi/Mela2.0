@@ -1,3 +1,5 @@
+from bscore.treatment import PredeterminedTreatment
+
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.data.enums.internal import (
     TreeSpecies,
@@ -6,7 +8,6 @@ from lukefi.metsi.data.enums.internal import (
     Origin
 )
 from lukefi.metsi.domain.forestry_treatments.regeneration import regeneration_fn
-from lukefi.metsi.core.treatment import PredeterminedTreatment
 
 
 def _regeneration_species_fn(stand: ForestStand) -> TreeSpecies:

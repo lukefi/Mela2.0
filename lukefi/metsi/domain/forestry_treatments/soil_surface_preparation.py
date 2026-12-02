@@ -1,8 +1,10 @@
 from typing import Optional
+
+from bscore.collected_data import OpTuple
+from bscore.treatment import Treatment
+
 from lukefi.metsi.data.enums.internal import SoilPreparationType
 from lukefi.metsi.data.model import ForestStand
-from lukefi.metsi.core.collected_data import OpTuple
-from lukefi.metsi.core.treatment import Treatment
 
 
 def soil_surface_preparation_fn(stand: ForestStand,

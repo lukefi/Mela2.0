@@ -1,10 +1,11 @@
 from dataclasses import dataclass
 from typing import Any
 
+from bscore.exceptions import ConfigurationException
+from bscore.model import ComputationalUnit
+from bscore.sim_control import Preprocessing, Resimulation, Simulation, Updating
+
 from lukefi.metsi.app.metsi_enum import RunMode, StateFormat, StrataOrigin
-from lukefi.metsi.core.exceptions import ConfigurationException
-from lukefi.metsi.core.model import ComputationalUnit
-from lukefi.metsi.core.sim_control import Preprocessing, Resimulation, Simulation, Updating
 from lukefi.metsi.data.formats.declarative_conversion import Conversion
 
 

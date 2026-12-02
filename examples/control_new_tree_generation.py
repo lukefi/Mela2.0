@@ -1,6 +1,8 @@
 import numpy as np
+
+from bscore.sim_control import Preprocessing
+
 from lukefi.metsi.app.metsi_enum import RunMode, StateFormat
-from lukefi.metsi.core.sim_control import Preprocessing
 from lukefi.metsi.data.enums.internal import LandUseCategory, TreeCategory, TreeType
 from lukefi.metsi.data.enums.vmi import VmiIteration
 from lukefi.metsi.data.model import ForestStand

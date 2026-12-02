@@ -1,10 +1,11 @@
 from copy import copy
 from functools import wraps
 
+from bscore.collected_data import CollectedData
+from bscore.transition import TransitionFn
+
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.domain.collected_data import NaturalProcessInfo
-from lukefi.metsi.core.collected_data import CollectedData
-from lukefi.metsi.core.transition import TransitionFn
 
 
 def natural_process_transition(natural_process_func: TransitionFn[ForestStand]):

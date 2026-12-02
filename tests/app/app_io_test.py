@@ -3,11 +3,11 @@ import tempfile
 from pathlib import Path
 from unittest.mock import patch
 
+from bscore.exceptions import ConfigurationException
 
 from lukefi.metsi.app.app_io import parse_cli_arguments
 from lukefi.metsi.app.file_io import delete_existing_export_files
 from lukefi.metsi.app.metsi_enum import RunMode, StateFormat
-from lukefi.metsi.core.exceptions import ConfigurationException
 from lukefi.metsi.app.metsi_control import AppConfiguration
 
 class TestAppIO(unittest.TestCase):

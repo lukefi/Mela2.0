@@ -1,17 +1,18 @@
+from bscore.generators import Alternatives, Sequence, Event
+from bscore.transition import Transition
+from bscore.instructions import SimulationInstruction
+from bscore.sim_control import Preprocessing, Simulation
+from bscore.treatment import Treatment
+
 from lukefi.metsi.app.metsi_control import AppConfiguration, MetsiControl
 from lukefi.metsi.app.metsi_enum import RunMode, StateFormat
-from lukefi.metsi.core.sim_control import Preprocessing, Simulation
 from lukefi.metsi.data.enums.internal import CuttingMethod
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.domain.natural_processes.grow_acta import grow_acta_fn
-from lukefi.metsi.core.generators import Alternatives, Sequence, Event
-from lukefi.metsi.core.transition import Transition
-from lukefi.metsi.core.instructions import SimulationInstruction
 from lukefi.metsi.domain.conditions import TimePoints
 from lukefi.metsi.domain.forestry_types import ForestCondition
 from lukefi.metsi.domain.forestry_types import ForestOpPayload
 from lukefi.metsi.domain.pre_ops import filter_stands, filter_trees, generate_reference_trees, scale_area_weight
-from lukefi.metsi.core.treatment import Treatment
 
 
 def do_a_thing(x):

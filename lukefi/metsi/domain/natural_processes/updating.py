@@ -1,9 +1,9 @@
-from lukefi.metsi.core.exceptions import MetsiException
-from lukefi.metsi.core.model import ComputationalUnit
-from lukefi.metsi.core.transition import TransitionFn
-from lukefi.metsi.core.collected_data import OpTuple
-from lukefi.metsi.core.treatment import Treatment
-from lukefi.metsi.core.updating import get_step_and_treatments
+from bscore.exceptions import MetsiException
+from bscore.model import ComputationalUnit
+from bscore.transition import TransitionFn
+from bscore.collected_data import OpTuple
+from bscore.treatment import Treatment
+from bscore.updating import get_step_and_treatments
 
 
 def update_to_year_fn[T: ComputationalUnit](unit: T,

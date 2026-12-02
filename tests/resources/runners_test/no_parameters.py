@@ -1,10 +1,11 @@
+from bscore.sim_control import Simulation
+from bscore.condition import Condition
+from bscore.instructions import SimulationInstruction
+from bscore.generators import Sequence, Event
+
 from lukefi.metsi.app.metsi_enum import RunMode, StateFormat
 from lukefi.metsi.app.metsi_control import MetsiControl, AppConfiguration
-from lukefi.metsi.core.sim_control import Simulation
 from lukefi.metsi.domain.conditions import TimePoints
-from lukefi.metsi.core.condition import Condition
-from lukefi.metsi.core.instructions import SimulationInstruction
-from lukefi.metsi.core.generators import Sequence, Event
 from tests.toy_model import ToyModel, ToyTransition, toy_inc
 
 

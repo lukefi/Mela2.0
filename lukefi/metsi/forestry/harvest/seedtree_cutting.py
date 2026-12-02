@@ -2,7 +2,11 @@ from typing import Any
 
 import numpy as np
 
-from lukefi.metsi.core.exceptions import MetsiException
+from bscore.exceptions import MetsiException
+from bscore.collected_data import CollectedData, OpTuple
+from bscore.treatment import Treatment
+from bscore.utils.select_units import Mode, SelectionSet, SelectionTarget, select_units
+
 from lukefi.metsi.data.enums.internal import CuttingMethod, Storey, TreeManagementCategory
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.data.vector_model import ReferenceTrees
@@ -12,9 +16,6 @@ from lukefi.metsi.domain.natural_processes.motti_util import (
     update_motti_state_after_cutting)
 from lukefi.metsi.forestry.aggregates_internal import calc_tree_basal_areas
 from lukefi.metsi.forestry.naturalprocess.motti_dll_wrapper import Motti4DLL
-from lukefi.metsi.core.collected_data import CollectedData, OpTuple
-from lukefi.metsi.core.treatment import Treatment
-from lukefi.metsi.core.utils.select_units import Mode, SelectionSet, SelectionTarget, select_units
 from lukefi.metsi.forestry.storey import update_storeys
 
 

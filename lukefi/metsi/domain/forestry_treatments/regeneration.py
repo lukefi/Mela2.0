@@ -3,6 +3,10 @@ from typing import overload
 
 import numpy as np
 
+from bscore.collected_data import OpTuple
+from bscore.exceptions import MetsiException
+from bscore.treatment import Treatment
+
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.data.conversion.internal2motti import convert_species, convert_soil_preparation_type
 from lukefi.metsi.data.enums.internal import (
@@ -17,9 +21,6 @@ from lukefi.metsi.domain.natural_processes.motti_util import (
 )
 from lukefi.metsi.forestry.aggregates_internal import calc_mean_height, calc_tree_basal_areas
 from lukefi.metsi.forestry.naturalprocess.motti_dll_wrapper import Motti4DLL
-from lukefi.metsi.core.collected_data import OpTuple
-from lukefi.metsi.core.exceptions import MetsiException
-from lukefi.metsi.core.treatment import Treatment
 
 SPECIES_SUITABLE_FOR_MIXED_REGENERATION = {TreeSpecies.PINE, TreeSpecies.SPRUCE, TreeSpecies.SILVER_BIRCH}
 

@@ -2,6 +2,9 @@ from abc import abstractmethod
 import xml.etree.ElementTree as ET
 import numpy as np
 from pandas import DataFrame, Series
+
+from bscore.exceptions import MetsiException
+
 from lukefi.metsi.app.console_logging import print_logline
 from lukefi.metsi.data.conversion import fc2internal
 from lukefi.metsi.data.enums.internal import CRS, CuttingMethod, OwnerCategory
@@ -12,7 +15,6 @@ from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.data.vector_model import DTYPES_STRATA, TreeStrata
 from lukefi.metsi.domain.forestry_types import StandList
 from lukefi.metsi.forestry.preprocessing.updating_treatments.fc.fc_ops2treatments import IMPLEMENTED_FC_TREATMENTS
-from lukefi.metsi.core.exceptions import MetsiException
 
 
 class ForestCentreBuilder(ForestBuilder):

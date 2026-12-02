@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [11.0.0] - 2026-12-02
+
+### Changed
+
+- Removed `lukefi.metsi.core` and added `branch-sim-core` as a dependency
+
 ## [10.6.1] - 2026-11-27
 
 ### Fixed

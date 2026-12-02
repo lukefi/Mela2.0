@@ -1,6 +1,11 @@
 from typing import Any
 import numpy as np
 
+from bscore.collected_data import OpTuple, CollectedData
+from bscore.utils.select_units import select_units, SelectionSet, SelectionTarget, Mode
+from bscore.exceptions import MetsiException
+from bscore.treatment import Treatment
+
 from lukefi.metsi.data.enums.internal import CuttingMethod
 from lukefi.metsi.data.model import ForestStand
 from lukefi.metsi.data.vector_model import ReferenceTrees
@@ -8,10 +13,6 @@ from lukefi.metsi.domain.collected_data import RemovedTrees
 from lukefi.metsi.domain.natural_processes.motti_util import update_motti_state_after_cutting
 from lukefi.metsi.forestry.aggregates_internal import calc_tree_basal_areas
 from lukefi.metsi.forestry.storey import manage_existing_storeys
-from lukefi.metsi.core.collected_data import OpTuple, CollectedData
-from lukefi.metsi.core.utils.select_units import select_units, SelectionSet, SelectionTarget, Mode
-from lukefi.metsi.core.exceptions import MetsiException
-from lukefi.metsi.core.treatment import Treatment
 
 
 def cutting_fn(stand: ForestStand,

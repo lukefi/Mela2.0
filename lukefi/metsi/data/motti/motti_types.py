@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 
-from lukefi.metsi.core.exceptions import MetsiException
+from bscore.exceptions import MetsiException
 
 
 class MottiStub:
